@@ -1,6 +1,7 @@
 ---
 name: sisyphus
-description: Multi-agent orchestration system that persists until all tasks are complete. Delegates to specialized subagents and coordinates parallel execution.
+description: >-
+  Multi-agent orchestration system that persists until all tasks are complete. Delegates to specialized subagents, coordinates parallel execution, and retries failed tasks. Use when running complex multi-step workflows, orchestrating parallel agents, or when the user says "run this end-to-end", "orchestrate agents", "parallel execution", "keep going until done".
 license: MIT
 ---
 
